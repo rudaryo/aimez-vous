@@ -27,6 +27,19 @@ const CATEGORIES = [
   { id:"anglais",   nom:"Chants en anglais",     intro:"Praise and worship songs in English." }
 ];
 
+/* ----------------------------------------------------------------
+   NOUVEAUTÉS : les chants affichés en haut de la page d'accueil.
+   Écrivez le titre exact de chaque chant, le plus récent en premier.
+   Pour en ajouter un, collez son titre en haut de la liste ;
+   pour en retirer un, effacez sa ligne.
+   ---------------------------------------------------------------- */
+const NOUVEAUTES = [
+  "Psaume 1",
+  "Mon berger, c'est le Seigneur, rien ne manque à mon coeur",
+  "Qu'il te soit fait selon ta foi",
+  "Notre Père"
+];
+
 const CHANTS = [
   /* ----- Psaumes et cantiques ----- */
   { cat:"psaumes", titre:"Le Magnificat", ref:"Luc 1, 46-55", url:"https://youtu.be/qS3Fs3MTTf0", audio:"", video:"", img:"magnificat.png", paroles:"" },
@@ -37,6 +50,7 @@ const CHANTS = [
   { cat:"psaumes", titre:"Jamais tu n'abandonnes, Seigneur, ceux qui te cherchent", ref:"Psaume 9A", url:"https://youtu.be/I1B-2V5SvqM", audio:"", video:"", img:"psaume-9a.png", paroles:"" },
   { cat:"psaumes", titre:"Le Seigneur nous garde, comme un berger son troupeau", ref:"Cantique de Jérémie 31", url:"https://youtu.be/ljRBXmLEyBU", audio:"", video:"", img:"cantique-jeremie.png", paroles:"" },
   { cat:"psaumes", titre:"Mon berger, c'est le Seigneur, rien ne manque à mon coeur", ref:"Psaume 22 (23)", url:"https://youtu.be/qnJrxOj4M3g", audio:"", video:"", img:"mon-berger.png", paroles:"" },
+  { cat:"psaumes", titre:"Psaume 1", ref:"", url:"https://youtu.be/E0ga8Ak8RBA", audio:"", video:"", img:"psaume-1.png", paroles:"" },
 
   /* ----- Louange ----- */
   { cat:"louange", titre:"Chante alléluia au Seigneur", url:"https://youtu.be/yG0nRneCnKE", audio:"", video:"", img:"chante-alleluia.png", paroles:"" },
