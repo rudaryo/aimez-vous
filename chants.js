@@ -34,6 +34,7 @@ const CATEGORIES = [
    pour en retirer un, effacez sa ligne.
    ---------------------------------------------------------------- */
 const NOUVEAUTES = [
+  "Pourquoi ce tumulte parmi les hommes",
   "Psaume 1",
   "Mon berger, c'est le Seigneur, rien ne manque à mon coeur",
   "Qu'il te soit fait selon ta foi",
