@@ -34,6 +34,7 @@ const CATEGORIES = [
    pour en retirer un, effacez sa ligne.
    ---------------------------------------------------------------- */
 const NOUVEAUTES = [
+  "Alléluia, c'est Noël !",
   "Psaume-2: Pourquoi ce tumulte parmi les hommes",
   "Psaume 1",
   "Mon berger, c'est le Seigneur, rien ne manque à mon coeur",
@@ -65,6 +66,7 @@ const CHANTS = [
   { cat:"louange", titre:"Peuple de feu", url:"https://youtu.be/fTxQHUNkb5A", audio:"", video:"", img:"peuple-de-feu.png", paroles:"" },
   { cat:"louange", titre:"Souffle de Dieu, souffle de vie", url:"https://youtu.be/O5ecdmG6jPc", audio:"", video:"", img:"souffle-de-dieu.png", paroles:"" },
   { cat:"louange", titre:"Qu'il te soit fait selon ta foi", ref:"Matthieu 8, 13 · Marc 9, 24", url:"https://youtu.be/QWuk7vMQz6A", audio:"", video:"", img:"selon-ta-foi.png", paroles:"" },
+  { cat:"louange", titre:"Alléluia, c'est Noël !", ref:"Luc 2, 1-14", url:"https://youtu.be/hur8obO2Ua0", audio:"", video:"", img:"alleluia-cest-noel.png", paroles:"" },
 
   /* ----- Adoration ----- */
   { cat:"adoration", titre:"Ta présence divine", url:"https://youtu.be/vb2SqpYWY3w", audio:"", video:"", img:"presence-divine.png", paroles:"" },
