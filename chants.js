@@ -52,7 +52,7 @@ const CHANTS = [
   { cat:"psaumes", titre:"Le Seigneur nous garde, comme un berger son troupeau", ref:"Cantique de Jérémie 31", url:"https://youtu.be/ljRBXmLEyBU", audio:"", video:"", img:"cantique-jeremie.png", paroles:"" },
   { cat:"psaumes", titre:"Mon berger, c'est le Seigneur, rien ne manque à mon coeur", ref:"Psaume 22 (23)", url:"https://youtu.be/qnJrxOj4M3g", audio:"", video:"", img:"mon-berger.png", paroles:"" },
   { cat:"psaumes", titre:"Psaume 1", ref:"", url:"https://youtu.be/E0ga8Ak8RBA", audio:"", video:"", img:"psaume-1.png", paroles:"" },
-  { cat:"psaumes", titre:"Pourquoi ce tumulte parmi les hommes", ref:"Psaume 2", url:"https://youtu.be/SND-1JBhQA0", audio:"", video:"", img:"psaume-2.png", paroles:"" },
+  { cat:"psaumes", titre:"Psaume- 2: Pourquoi ce tumulte parmi les hommes", ref:"Psaume 2", url:"https://youtu.be/SND-1JBhQA0", audio:"", video:"", img:"psaume-2.png", paroles:"" },
 
   /* ----- Louange ----- */
   { cat:"louange", titre:"Chante alléluia au Seigneur", url:"https://youtu.be/yG0nRneCnKE", audio:"", video:"", img:"chante-alleluia.png", paroles:"" },
