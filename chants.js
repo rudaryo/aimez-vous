@@ -20,6 +20,7 @@
 const CHAINE_YOUTUBE = "https://www.youtube.com/@pierre_jr1102";
 
 const CATEGORIES = [
+  { id:"noel",      nom:"Noël",                  intro:"Pour célébrer la naissance du Sauveur, Emmanuel, Dieu avec nous." },
   { id:"psaumes",   nom:"Psaumes et cantiques",  intro:"Les psaumes et cantiques de la liturgie, à chanter avec l'Église." },
   { id:"louange",   nom:"Louange",               intro:"Pour acclamer le Seigneur et rendre grâce dans la joie." },
   { id:"adoration", nom:"Adoration",             intro:"Pour la prière silencieuse, l'Eucharistie et le cœur à cœur avec Dieu." },
@@ -34,6 +35,7 @@ const CATEGORIES = [
    pour en retirer un, effacez sa ligne.
    ---------------------------------------------------------------- */
 const NOUVEAUTES = [
+  "Sanz Nou Regar Segner",
   "Alléluia, c'est Noël !",
   "Psaume-2: Pourquoi ce tumulte parmi les hommes",
   "Psaume 1",
@@ -43,6 +45,10 @@ const NOUVEAUTES = [
 ];
 
 const CHANTS = [
+  /* ----- Noël ----- */
+  { cat:"noel", titre:"Sanz Nou Regar Segner", ref:"", url:"https://youtu.be/ttYTzXnZeTQ", audio:"", video:"", img:"sanz-nou-regar.png", paroles:"" },
+  { cat:"noel", titre:"Alléluia, c'est Noël !", ref:"Luc 2, 1-14", url:"https://youtu.be/hur8obO2Ua0", audio:"", video:"", img:"alleluia-cest-noel.png", paroles:"" },
+
   /* ----- Psaumes et cantiques ----- */
   { cat:"psaumes", titre:"Le Magnificat", ref:"Luc 1, 46-55", url:"https://youtu.be/qS3Fs3MTTf0", audio:"", video:"", img:"magnificat.png", paroles:"" },
   { cat:"psaumes", titre:"Notre Père", ref:"Matthieu 6, 9-13", url:"https://www.youtube.com/shorts/JeiGFilMls4", audio:"", video:"", img:"notre-pere.png", paroles:"" },
@@ -66,7 +72,6 @@ const CHANTS = [
   { cat:"louange", titre:"Peuple de feu", url:"https://youtu.be/fTxQHUNkb5A", audio:"", video:"", img:"peuple-de-feu.png", paroles:"" },
   { cat:"louange", titre:"Souffle de Dieu, souffle de vie", url:"https://youtu.be/O5ecdmG6jPc", audio:"", video:"", img:"souffle-de-dieu.png", paroles:"" },
   { cat:"louange", titre:"Qu'il te soit fait selon ta foi", ref:"Matthieu 8, 13 · Marc 9, 24", url:"https://youtu.be/QWuk7vMQz6A", audio:"", video:"", img:"selon-ta-foi.png", paroles:"" },
-  { cat:"louange", titre:"Alléluia, c'est Noël !", ref:"Luc 2, 1-14", url:"https://youtu.be/hur8obO2Ua0", audio:"", video:"", img:"alleluia-cest-noel.png", paroles:"" },
 
   /* ----- Adoration ----- */
   { cat:"adoration", titre:"Ta présence divine", url:"https://youtu.be/vb2SqpYWY3w", audio:"", video:"", img:"presence-divine.png", paroles:"" },
