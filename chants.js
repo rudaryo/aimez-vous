@@ -35,6 +35,7 @@ const CATEGORIES = [
    pour en retirer un, effacez sa ligne.
    ---------------------------------------------------------------- */
 const NOUVEAUTES = [
+  "Psaume 104 /105: Le Seigneur, c’est lui notre Dieu ; il s’est toujours souvenu.",
   "Sanz Nou Regar Segner",
   "Alléluia, c'est Noël !",
   "Psaume-2: Pourquoi ce tumulte parmi les hommes",
@@ -60,6 +61,7 @@ const CHANTS = [
   { cat:"psaumes", titre:"Mon berger, c'est le Seigneur, rien ne manque à mon coeur", ref:"Psaume 22 (23)", url:"https://youtu.be/qnJrxOj4M3g", audio:"", video:"", img:"mon-berger.png", paroles:"" },
   { cat:"psaumes", titre:"Psaume 1", ref:"", url:"https://youtu.be/E0ga8Ak8RBA", audio:"", video:"", img:"psaume-1.png", paroles:"" },
   { cat:"psaumes", titre:"Psaume-2: Pourquoi ce tumulte parmi les hommes", ref:"", url:"https://youtu.be/SND-1JBhQA0", audio:"", video:"", img:"psaume-2.png", paroles:"" },
+  { cat:"psaumes", titre:"Psaume 104 /105: Le Seigneur, c’est lui notre Dieu ; il s’est toujours souvenu.", ref:"Psaume 104 (105)", url:"https://youtu.be/71vcjAPChsA", audio:"", video:"", img:"psaume-105.png", paroles:"" },
 
   /* ----- Louange ----- */
   { cat:"louange", titre:"Chante alléluia au Seigneur", url:"https://youtu.be/yG0nRneCnKE", audio:"", video:"", img:"chante-alleluia.png", paroles:"" },
