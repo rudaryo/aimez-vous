@@ -20,7 +20,7 @@
 const CHAINE_YOUTUBE = "https://www.youtube.com/@pierre_jr1102";
 
 const CATEGORIES = [
-  { id:"noel",      nom:"Noël",                  intro:"Pour célébrer la naissance du Sauveur, Emmanuel, Dieu avec nous." },
+  { id:"noel",      nom:"La Nativité",           intro:"Pour célébrer la naissance du Sauveur, Emmanuel, Dieu avec nous." },
   { id:"psaumes",   nom:"Psaumes et cantiques",  intro:"Les psaumes et cantiques de la liturgie, à chanter avec l'Église." },
   { id:"louange",   nom:"Louange",               intro:"Pour acclamer le Seigneur et rendre grâce dans la joie." },
   { id:"adoration", nom:"Adoration",             intro:"Pour la prière silencieuse, l'Eucharistie et le cœur à cœur avec Dieu." },
@@ -46,7 +46,7 @@ const NOUVEAUTES = [
 ];
 
 const CHANTS = [
-  /* ----- Noël ----- */
+  /* ----- La Nativité ----- */
   { cat:"noel", titre:"Sanz Nou Regar Segner", ref:"", url:"https://youtu.be/ttYTzXnZeTQ", audio:"", video:"", img:"sanz-nou-regar.png", paroles:"" },
   { cat:"noel", titre:"Alléluia, c'est Noël !", ref:"Luc 2, 1-14", url:"https://youtu.be/hur8obO2Ua0", audio:"", video:"", img:"alleluia-cest-noel.png", paroles:"" },
 
