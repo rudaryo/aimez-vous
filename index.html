@@ -198,6 +198,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <span><strong>Lire la Bible</strong>
     <span>Toute la Parole de Dieu, avec une recherche par mot</span></span>
   </a>
+  <a href="https://www.aelf.org/" id="lectures-jour" target="_blank" rel="noopener">
+    <span class="icone" aria-hidden="true">🕯️</span>
+    <span><strong>Lectures du jour</strong>
+    <span>Les lectures et l'évangile de la messe, sur le site de l'AELF</span></span>
+  </a>
 </div>
 
 <section class="nouveautes" id="nouveautes" hidden aria-labelledby="titre-nv">
@@ -297,6 +302,13 @@ function construireNouveautes(){
   window.addEventListener("resize", maj);
   maj();
 }
+
+/* Lien vers les lectures du jour (AELF), avec la date d'aujourd'hui */
+(function(){
+  const d = new Date();
+  const j = d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+  $("#lectures-jour").href = "https://www.aelf.org/" + j + "/romain/messe";
+})();
 
 construireOnglets();
 afficher();
