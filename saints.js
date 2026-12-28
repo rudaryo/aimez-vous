@@ -353,6 +353,16 @@ Bénissez les familles et les jeunes,
 et apprenez-nous à tout confier à Marie.
 Amen.` },
 
+  { nom:"Saint Carlo Acutis", cat:"modernes", fete:[12,10], dates:"1991-2006", patron:"Les jeunes ; on l'invoque aussi pour ceux qui travaillent avec internet", refs:"Béatifié à Assise le 10 octobre 2020 ; canonisé par le pape Léon XIV le 7 septembre 2025, avec saint Pier Giorgio Frassati ; mémoire liturgique fixée au 12 octobre, jour de sa mort", img:"",
+    vie:"Né à Londres en 1991 et élevé à Milan, Carlo aime Jésus dès son enfance : après sa première communion, il va à la messe chaque jour, se confesse souvent et prie le chapelet. Passionné d'informatique, il crée une exposition sur les miracles eucharistiques qui fait le tour du monde. Il meurt d'une leucémie foudroyante le 12 octobre 2006, à 15 ans, et repose à Assise. Il disait : « La tristesse, c'est se regarder soi-même ; le bonheur, c'est regarder Dieu. » Il est le premier saint de la génération des « millennials ».",
+    priere:`Saint Carlo Acutis,
+vous qui avez fait de l'Eucharistie votre chemin vers le ciel,
+aidez les jeunes à rencontrer Jésus vivant.
+Apprenez-nous à bien utiliser internet et nos écrans
+pour faire le bien et annoncer l'Évangile.
+Gardez nos cœurs tournés vers Dieu, et non vers nous-mêmes.
+Amen.` },
+
   { nom:"Saint Patrick", cat:"apotres", fete:[17,3], dates:"Ve siècle", patron:"L'Irlande", refs:"La Confession de saint Patrick ; la « Cuirasse de saint Patrick » (prière traditionnelle)", img:"",
     vie:"Enlevé par des pirates dans sa jeunesse, Patrick devient esclave en Irlande, où il apprend à prier. Libéré, il devient prêtre puis évêque, et revient annoncer l'Évangile au peuple irlandais. La tradition dit qu'il expliquait la Trinité avec une feuille de trèfle.",
     priere:`Saint Patrick,
