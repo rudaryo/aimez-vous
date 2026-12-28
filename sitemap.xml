@@ -3,6 +3,7 @@
   <url><loc>https://aimez-vous.org/</loc></url>
   <url><loc>https://aimez-vous.org/rosaire.html</loc></url>
   <url><loc>https://aimez-vous.org/bible.html</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html</loc></url>
   <url><loc>https://aimez-vous.org/chant.html?c=sanz-nou-regar-segner</loc></url>
   <url><loc>https://aimez-vous.org/chant.html?c=alleluia-c-est-noel</loc></url>
   <url><loc>https://aimez-vous.org/chant.html?c=le-magnificat</loc></url>
@@ -15,7 +16,6 @@
   <url><loc>https://aimez-vous.org/chant.html?c=mon-berger-c-est-le-seigneur-rien-ne-manque-a-mon-coeur</loc></url>
   <url><loc>https://aimez-vous.org/chant.html?c=psaume-1</loc></url>
   <url><loc>https://aimez-vous.org/chant.html?c=psaume-2-pourquoi-ce-tumulte-parmi-les-hommes</loc></url>
-  <url><loc>https://aimez-vous.org/chant.html?c=psaume-104-105-le-seigneur-c-est-lui-notre-dieu-il-s-est-toujours-souvenu</loc></url>
   <url><loc>https://aimez-vous.org/chant.html?c=chante-alleluia-au-seigneur</loc></url>
   <url><loc>https://aimez-vous.org/chant.html?c=beni-sois-tu-seigneur-notre-dieu</loc></url>
   <url><loc>https://aimez-vous.org/chant.html?c=hosanna</loc></url>
@@ -58,4 +58,41 @@
   <url><loc>https://aimez-vous.org/chant.html?c=two-minutes-more</loc></url>
   <url><loc>https://aimez-vous.org/chant.html?c=i-turned-him-away</loc></url>
   <url><loc>https://aimez-vous.org/chant.html?c=don-t-turn-me-away</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-marie-mere-de-dieu</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=notre-dame-de-lourdes</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-joseph</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saints-joachim-et-anne</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-jean-baptiste</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saints-pierre-et-paul</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-marie-madeleine</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-etienne</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-jean-apotre</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-michel-archange</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-cecile</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-augustin</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-thomas-d-aquin</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-antoine-de-padoue</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-catherine-de-sienne</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-therese-d-avila</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-therese-de-l-enfant-jesus</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-benoit</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-dominique</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-francois-d-assise</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-claire-d-assise</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-rita-de-cascia</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-jeanne-d-arc</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-ignace-de-loyola</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-francois-xavier</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-vincent-de-paul</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-louis-marie-grignion-de-montfort</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-jean-marie-vianney-cure-d-ars</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-jean-bosco</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-bernadette-soubirous</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-charbel</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-padre-pio</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-faustine</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=sainte-teresa-de-calcutta</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-jean-paul-ii</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=saint-patrick</loc></url>
+  <url><loc>https://aimez-vous.org/saints.html?s=bienheureux-jacques-desire-laval</loc></url>
 </urlset>
