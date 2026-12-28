@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PBZQS8XS');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les saints | Aimez-Vous</title>
+<meta name="description" content="Les saints de l'Église : leur vie, leur fête et une prière à chacun, à lire, prier et partager.">
+<meta property="og:title" content="Les saints | Aimez-Vous">
+<meta property="og:description" content="La vie des saints, leur fête et une prière à chacun.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕯️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --nuit:#14223F; --manteau:#2C4A86; --cierge:#E9B949;
+    --page:#F7F8FB; --encre:#1B2232; --doux:#5A6378; --trait:#DCE1EC;
+    --display:"Marcellus", Georgia, "Times New Roman", serif;
+    --texte:"Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--page);color:var(--encre);font-family:var(--texte);font-size:18px;line-height:1.5}
+  a{color:inherit}
+  button{font:inherit}
+  :focus-visible{outline:3px solid var(--cierge);outline-offset:3px;border-radius:4px}
+
+  .haut{background:var(--nuit);color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) 20px 14px}
+  .haut-int{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .marque{font-family:var(--display);font-size:1.5rem;text-decoration:none}
+  .retour{color:#DDE3F0;text-decoration:none;font-size:1rem}
+  .retour:hover{color:var(--cierge);text-decoration:underline}
+
+  .titre-page{background:var(--nuit);color:#fff;text-align:center;padding:14px 20px 40px}
+  .titre-page h1{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,7vw,3.6rem);margin:0;line-height:1.05}
+  .titre-page p{margin:10px auto 0;color:#C6CEE0;max-width:48ch}
+
+  main{max-width:1100px;margin:0 auto;padding:0 20px 48px}
+
+  /* ---------- Fête du jour ---------- */
+  .jour{
+    margin-top:-24px;position:relative;background:#fff;border:1px solid var(--trait);border-left:6px solid var(--cierge);
+    border-radius:12px;padding:16px 20px;box-shadow:0 8px 24px rgba(20,34,63,.12);
+    display:flex;align-items:center;gap:16px;cursor:pointer;text-align:left;width:100%;color:inherit;
+  }
+  .jour:hover strong{text-decoration:underline}
+  .jour small{display:block;color:var(--doux);font-size:.95rem}
+  .jour strong{font-family:var(--display);font-weight:400;font-size:1.35rem;color:var(--nuit)}
+  .jour .medaillon{width:64px;flex:none}
+  .jour .medaillon span{font-size:.7rem}
+  .jour .medaillon{padding:8px}
+
+  /* ---------- Filtres ---------- */
+  .outils{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:26px 0 6px}
+  .familles{display:flex;gap:8px;overflow-x:auto;flex:1 1 auto;scrollbar-width:none;padding-bottom:2px}
+  .familles::-webkit-scrollbar{display:none}
+  .famille{
+    flex:none;border:1px solid #CBD2E1;background:#fff;color:var(--encre);
+    padding:7px 15px;border-radius:999px;cursor:pointer;white-space:nowrap;font-size:.98rem;
+  }
+  .famille[aria-pressed="true"]{background:var(--manteau);border-color:var(--manteau);color:#fff}
+  .recherche{flex:0 1 240px;min-width:180px}
+  .recherche input{width:100%;font:inherit;font-size:.98rem;padding:8px 14px;border-radius:999px;border:1px solid #CBD2E1;background:#fff;color:var(--encre)}
+
+  /* ---------- Galerie ---------- */
+  section{padding-top:26px}
+  section h2{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,4vw,2rem);margin:0 0 14px;color:var(--nuit)}
+  .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px}
+  .carte{
+    display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;cursor:pointer;
+    background:#fff;border:1px solid var(--trait);border-radius:14px;padding:18px 12px 14px;color:inherit;
+    transition:box-shadow .15s, transform .15s;
+  }
+  .carte:hover{box-shadow:0 8px 22px rgba(20,34,63,.14);transform:translateY(-2px)}
+  .carte .nom{font-weight:500;line-height:1.25}
+  .carte .fete{font-size:.9rem;color:var(--doux)}
+
+  /* ---------- Médaillon ---------- */
+  .medaillon{
+    --c:var(--manteau);
+    width:118px;aspect-ratio:1;border-radius:50%;position:relative;flex:none;
+    background:radial-gradient(circle at 35% 30%, color-mix(in srgb,var(--c) 55%, #fff) 0%, var(--c) 55%, color-mix(in srgb,var(--c) 70%, #000) 100%);
+    box-shadow:0 0 0 3px var(--cierge), 0 0 0 6px #fff, 0 0 0 7px color-mix(in srgb,var(--cierge) 60%, #fff), 0 6px 14px rgba(20,34,63,.25);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;overflow:hidden;color:#fff;
+  }
+  .medaillon::before{content:"✝";color:var(--cierge);font-size:.95rem;line-height:1;margin-bottom:4px}
+  .medaillon span{font-family:var(--display);font-size:.95rem;line-height:1.15;text-align:center;text-wrap:balance}
+  .medaillon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .medaillon.photo::before{display:none}
+
+  .vide{color:var(--doux);padding:30px 0}
+
+  /* ---------- Fiche du saint ---------- */
+  dialog{
+    border:0;border-radius:16px;padding:0;width:min(640px,calc(100% - 24px));max-height:calc(100% - 24px);
+    box-shadow:0 20px 60px rgba(0,0,0,.35);color:var(--encre);background:#fff;
+  }
+  dialog::backdrop{background:rgba(20,34,63,.6)}
+  .fiche-tete{background:var(--nuit);color:#fff;text-align:center;padding:28px 24px 22px;position:relative}
+  .fiche-tete .medaillon{margin:0 auto 14px;width:130px}
+  .fiche-tete h2{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,5vw,2rem);margin:0;line-height:1.15}
+  .fiche-tete p{margin:6px 0 0;color:#C6CEE0;font-size:1rem}
+  .fermer{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:1.4rem;cursor:pointer}
+  .fermer:hover{background:rgba(255,255,255,.28)}
+  .fiche-corps{padding:20px clamp(18px,5vw,32px) 26px}
+  .fiche-corps h3{font-family:var(--display);font-weight:400;font-size:1.3rem;color:var(--nuit);margin:18px 0 6px}
+  .fiche-corps h3:first-child{margin-top:0}
+  .patron{background:#F3F5FA;border-radius:8px;padding:8px 12px;font-size:1rem}
+  .priere{
+    font-family:var(--display);font-size:1.12rem;line-height:1.7;white-space:pre-line;
+    border-left:4px solid var(--cierge);padding:4px 0 4px 16px;color:var(--nuit);
+  }
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .bouton{border-radius:999px;padding:8px 18px;cursor:pointer;border:1px solid #CBD2E1;background:#fff;color:var(--encre);font-size:1rem}
+  .bouton.plein{background:var(--manteau);border-color:var(--manteau);color:#fff}
+  .bouton:hover{border-color:var(--manteau)}
+
+  .refs{font-size:.95rem;color:var(--doux);background:#F7F8FB;border-radius:8px;padding:10px 12px;margin:0}
+  .refs a{color:var(--manteau)}
+  .sources{margin-top:44px;padding-top:24px;border-top:1px solid var(--trait);font-size:.98rem;color:var(--doux)}
+  .sources h2{font-family:var(--display);font-weight:400;font-size:1.5rem;color:var(--nuit);margin:0 0 10px}
+  .sources ul{padding-left:20px;margin:8px 0}
+  .sources li{margin:4px 0}
+  .sources a{color:var(--manteau)}
+  .lien-sources{display:block;text-align:right;font-size:.95rem;margin-top:8px}
+  .lien-sources a{color:var(--manteau)}
+  footer{background:var(--nuit);color:#C6CEE0;text-align:center;padding:28px 20px calc(28px + env(safe-area-inset-bottom,0px));font-size:.95rem}
+  footer a{color:var(--cierge)}
+
+  @media (max-width:600px){
+    body{font-size:17px}
+    .grille{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+    .medaillon{width:100px}
+    .recherche{flex:1 1 100%}
+  }
+  @media print{
+    .haut,.titre-page,.outils,.jour,footer,.fermer,.actions{display:none}
+    body:has(dialog[open]) main{display:none}
+    dialog{position:static;box-shadow:none;width:100%;max-height:none}
+  }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PBZQS8XS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="haut">
+  <div class="haut-int">
+    <a class="marque" href="./">Aimez-Vous</a>
+    <a class="retour" href="./">Retour à l'accueil</a>
+  </div>
+</header>
+
+<div class="titre-page">
+  <h1>Les saints</h1>
+  <p>Ils ont suivi le Christ avant nous. Découvrez leur vie, leur fête, et priez avec eux.</p>
+</div>
+
+<main>
+  <button class="jour" id="jour" hidden></button>
+
+  <div class="outils">
+    <div class="familles" id="familles" role="group" aria-label="Familles de saints"></div>
+    <label class="recherche"><input type="search" id="recherche" placeholder="Chercher un saint…" aria-label="Chercher un saint"></label>
+  </div>
+  <p class="lien-sources"><a href="#sources">Sources et références ↓</a></p>
+
+  <div id="galerie"></div>
+
+  <section class="sources" id="sources" aria-labelledby="titre-sources">
+    <h2 id="titre-sources">Sources et références</h2>
+    <p>Les vies des saints de cette page ont été rédigées pour Aimez-Vous à partir des sources suivantes. Chaque fiche indique aussi ses propres références : passages de la Bible, écrits du saint et documents de l'Église.</p>
+    <ul>
+      <li><b>La Bible</b> : les références bibliques renvoient au texte que vous pouvez lire dans <a href="bible.html">notre Bible en ligne</a> (Louis Segond 1910).</li>
+      <li><b>Le Calendrier romain général</b> (Missel romain) pour les dates des fêtes, consultable par exemple sur <a href="https://gcatholic.org/calendar/2027/General-F-fr" target="_blank" rel="noopener">GCatholic – Calendrier romain général</a>.</li>
+      <li><b>Le Martyrologe romain</b>, liste officielle des saints et bienheureux de l'Église.</li>
+      <li><b>Vatican News – Saint du jour</b> : <a href="https://www.vaticannews.va/fr/saint-du-jour/06/22.html" id="vn-jour" target="_blank" rel="noopener">les saints du jour sur vaticannews.va</a>.</li>
+      <li><b>Nominis</b>, le calendrier des saints de la Conférence des évêques de France : <a href="https://nominis.cef.fr/" target="_blank" rel="noopener">nominis.cef.fr</a>.</li>
+      <li><b>Le Saint-Siège</b> : homélies de canonisation et de béatification sur <a href="https://www.vatican.va/" target="_blank" rel="noopener">vatican.va</a>, par exemple <a href="https://www.vatican.va/content/john-paul-ii/fr/homilies/1979/documents/hf_jp-ii_hom_19790429_beat-laval-coll.pdf" target="_blank" rel="noopener">l'homélie de Jean-Paul II pour la béatification du Père Laval (29 avril 1979)</a>.</li>
+      <li><b>Le Catéchisme de l'Église catholique</b>.</li>
+    </ul>
+    <p><b>Les prières</b> ont été composées pour Aimez-Vous, sauf la prière à saint Michel Archange, composée par le pape Léon XIII en 1886. Vous pouvez les prier, les imprimer et les partager librement.</p>
+  </section>
+</main>
+
+<dialog id="fiche" aria-labelledby="fiche-nom"></dialog>
+
+<footer><a href="./">Aimez-Vous</a> · Chants, prières et saints à découvrir et partager</footer>
+
+<script src="chants.js?v=2026-12-28"></script>
+<script src="saints.js?v=2026-12-28b"></script>
+<script>
+const $ = s => document.querySelector(s);
+const MOIS = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+const dateFete = f => (f[0]===1 ? "1er" : f[0]) + " " + MOIS[f[1]-1];
+const couleur = s => (FAMILLES.find(f => f.id === s.cat) || {}).couleur || "#2C4A86";
+const nomCourt = n => n.replace(/^(Saint|Sainte|Saints|Bienheureux|Bienheureuse)\s+/,"").replace(/,.*$/,"");
+let filtre = "tout";
+
+function medaillon(s){
+  if(s.img) return `<div class="medaillon photo" style="--c:${couleur(s)}"><img src="${echapper(s.img)}" alt="" loading="lazy" onerror="this.parentNode.classList.remove('photo');this.replaceWith(Object.assign(document.createElement('span'),{textContent:${JSON.stringify(nomCourt(s.nom))}}))"></div>`;
+  return `<div class="medaillon" style="--c:${couleur(s)}" aria-hidden="true"><span>${echapper(nomCourt(s.nom))}</span></div>`;
+}
+
+/* ---------- Fête du jour, ou prochaine fête ---------- */
+function feteDuJour(){
+  const auj = new Date(); auj.setHours(0,0,0,0);
+  const jours = s => {
+    let d = new Date(auj.getFullYear(), s.fete[1]-1, s.fete[0]);
+    if(d < auj) d = new Date(auj.getFullYear()+1, s.fete[1]-1, s.fete[0]);
+    return Math.round((d - auj) / 86400000);
+  };
+  const tries = [...SAINTS].sort((a,b) => jours(a) - jours(b));
+  const s = tries[0]; if(!s) return;
+  const n = jours(s);
+  const quand = n === 0 ? "Fête du jour" : n === 1 ? "Demain, fête de" : "Prochaine fête · " + dateFete(s.fete);
+  const b = $("#jour");
+  b.innerHTML = `${medaillon(s)}<div><small>${quand}</small><strong>${echapper(s.nom)}</strong></div>`;
+  b.hidden = false;
+  b.onclick = () => ouvrir(s);
+}
+
+/* ---------- Filtres et galerie ---------- */
+function construireFamilles(){
+  const liste = [{id:"tout",nom:"Tous les saints"}, ...FAMILLES];
+  $("#familles").innerHTML = liste.map(f =>
+    `<button class="famille" data-f="${f.id}" aria-pressed="${f.id===filtre}">${echapper(f.nom)}</button>`).join("");
+  $("#familles").querySelectorAll(".famille").forEach(b => b.addEventListener("click", () => {
+    filtre = b.dataset.f;
+    $("#familles").querySelectorAll(".famille").forEach(x => x.setAttribute("aria-pressed", x===b));
+    afficher();
+  }));
+}
+
+function afficher(){
+  const q = sansAccents($("#recherche").value.trim());
+  const familles = filtre === "tout" ? FAMILLES : FAMILLES.filter(f => f.id === filtre);
+  let html = "";
+  familles.forEach(f => {
+    const liste = SAINTS.filter(s => s.cat === f.id &&
+      (!q || sansAccents(s.nom + " " + (s.patron||"") + " " + s.vie).includes(q)));
+    if(!liste.length) return;
+    html += `<section><h2>${echapper(f.nom)}</h2><div class="grille">` +
+      liste.map(s => `<button class="carte" data-s="${s.slug}">${medaillon(s)}
+        <span class="nom">${echapper(s.nom)}</span>
+        <span class="fete">Fête le ${dateFete(s.fete)}</span></button>`).join("") +
+      `</div></section>`;
+  });
+  $("#galerie").innerHTML = html || `<p class="vide">Aucun saint ne correspond à « ${echapper($("#recherche").value)} ». Essayez un autre mot.</p>`;
+  $("#galerie").querySelectorAll(".carte").forEach(c =>
+    c.addEventListener("click", () => ouvrir(SAINTS.find(s => s.slug === c.dataset.s))));
+}
+
+/* ---------- Fiche ---------- */
+function ouvrir(s, sansHistorique){
+  if(!s) return;
+  const d = $("#fiche");
+  d.innerHTML = `
+    <div class="fiche-tete">
+      <button class="fermer" id="fermer" aria-label="Fermer">×</button>
+      ${medaillon(s)}
+      <h2 id="fiche-nom">${echapper(s.nom)}</h2>
+      <p>Fête le ${dateFete(s.fete)}${s.dates ? " · " + echapper(s.dates) : ""}</p>
+    </div>
+    <div class="fiche-corps">
+      ${s.patron ? `<p class="patron"><b>Patron :</b> ${echapper(s.patron)}</p>` : ""}
+      <h3>Sa vie</h3>
+      <p>${echapper(s.vie)}</p>
+      <h3>Références</h3>
+      <p class="refs">${echapper(s.refs || "")}${s.lien ? ` · <a href="${echapper(s.lien)}" target="_blank" rel="noopener">Lire le document</a>` : ""}
+        <br><a href="https://www.vaticannews.va/fr/saint-du-jour/${String(s.fete[1]).padStart(2,"0")}/${String(s.fete[0]).padStart(2,"0")}.html" target="_blank" rel="noopener">Les saints du ${dateFete(s.fete)} sur Vatican News</a>
+        · <a href="#sources" class="vers-sources">Toutes nos sources</a></p>
+      <h3>Prière</h3>
+      <div class="priere">${echapper(s.priere.trim())}</div>
+      <div class="actions">
+        <button class="bouton plein" id="partager">Partager</button>
+        <button class="bouton" id="imprimer">Imprimer la prière</button>
+      </div>
+    </div>`;
+  $("#fermer").onclick = () => d.close();
+  $("#imprimer").onclick = () => window.print();
+  d.querySelector(".vers-sources").onclick = e => { e.preventDefault(); d.close(); $("#sources").scrollIntoView({behavior:"smooth"}); };
+  $("#partager").onclick = async () => {
+    const url = location.origin + location.pathname + "?s=" + s.slug;
+    const donnees = { title: s.nom + " | Aimez-Vous", url };
+    if(navigator.share){ try{ await navigator.share(donnees); }catch(e){} }
+    else {
+      try{ await navigator.clipboard.writeText(url); $("#partager").textContent = "Lien copié"; }
+      catch(e){ prompt("Copiez ce lien :", url); }
+    }
+  };
+  if(!d.open) d.showModal();
+  d.scrollTop = 0;
+  document.title = s.nom + " | Aimez-Vous";
+  if(!sansHistorique) history.replaceState(null, "", "?s=" + s.slug);
+}
+$("#fiche").addEventListener("close", () => {
+  document.title = "Les saints | Aimez-Vous";
+  history.replaceState(null, "", location.pathname);
+});
+$("#fiche").addEventListener("click", e => { if(e.target === $("#fiche")) $("#fiche").close(); });
+
+(function(){ const d=new Date();
+  $("#vn-jour").href = "https://www.vaticannews.va/fr/saint-du-jour/" + String(d.getMonth()+1).padStart(2,"0") + "/" + String(d.getDate()).padStart(2,"0") + ".html"; })();
+$("#recherche").addEventListener("input", afficher);
+construireFamilles();
+afficher();
+feteDuJour();
+
+/* Lien direct vers un saint : saints.html?s=saint-joseph */
+const cle = new URLSearchParams(location.search).get("s");
+if(cle) ouvrir(SAINTS.find(s => s.slug === cle), true);
+</script>
+</body>
+</html>
