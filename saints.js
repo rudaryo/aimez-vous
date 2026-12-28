@@ -363,6 +363,16 @@ pour faire le bien et annoncer l'Évangile.
 Gardez nos cœurs tournés vers Dieu, et non vers nous-mêmes.
 Amen.` },
 
+  { nom:"Saint Pier Giorgio Frassati", cat:"modernes", fete:[4,7], dates:"1901-1925", patron:"Les étudiants, les jeunes, les sportifs et les alpinistes", refs:"Béatifié par Jean-Paul II le 20 mai 1990, qui l'appelait « l'homme des huit béatitudes » (Matthieu 5, 3-12) ; canonisé par le pape Léon XIV le 7 septembre 2025, avec saint Carlo Acutis ; mémoire liturgique le 4 juillet", img:"",
+    vie:"Né à Turin dans une famille aisée (son père dirige le journal La Stampa), Pier Giorgio est un étudiant joyeux, sportif et passionné de montagne. Nourri par l'Eucharistie et le chapelet, il donne son temps, son argent et même ses chaussures aux pauvres, souvent en secret. Il meurt à 24 ans d'une poliomyélite foudroyante, probablement contractée au chevet des malades. À son enterrement, les pauvres de Turin viennent en foule. Sa devise était « Verso l'alto » : vers les hauteurs !",
+    priere:`Saint Pier Giorgio Frassati,
+vous avez aimé Dieu, la montagne, vos amis et les pauvres.
+Donnez aux jeunes votre joie et votre courage,
+apprenez-nous à servir en secret ceux qui souffrent,
+et à toujours monter « vers les hauteurs »,
+vers Jésus, notre vrai sommet.
+Amen.` },
+
   { nom:"Saint Patrick", cat:"apotres", fete:[17,3], dates:"Ve siècle", patron:"L'Irlande", refs:"La Confession de saint Patrick ; la « Cuirasse de saint Patrick » (prière traditionnelle)", img:"",
     vie:"Enlevé par des pirates dans sa jeunesse, Patrick devient esclave en Irlande, où il apprend à prier. Libéré, il devient prêtre puis évêque, et revient annoncer l'Évangile au peuple irlandais. La tradition dit qu'il expliquait la Trinité avec une feuille de trèfle.",
     priere:`Saint Patrick,
