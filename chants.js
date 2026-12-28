@@ -61,7 +61,7 @@ const CHANTS = [
   { cat:"psaumes", titre:"Mon berger, c'est le Seigneur, rien ne manque à mon coeur", ref:"Psaume 22 (23)", url:"https://youtu.be/qnJrxOj4M3g", audio:"", video:"", img:"mon-berger.png", paroles:"" },
   { cat:"psaumes", titre:"Psaume 1", ref:"", url:"https://youtu.be/E0ga8Ak8RBA", audio:"", video:"", img:"psaume-1.png", paroles:"" },
   { cat:"psaumes", titre:"Psaume-2: Pourquoi ce tumulte parmi les hommes", ref:"", url:"https://youtu.be/SND-1JBhQA0", audio:"", video:"", img:"psaume-2.png", paroles:"" },
-  { cat:"psaumes", titre:"Ps 123 / 124: Comme un oiseau, nous avons échappé au filet du chasseur", ref:"", url:"https://youtu.be/xPTmDvG7vzg", audio:"", video:"", img:"Psaume_123_124.png", paroles:"" },
+  { cat:"psaumes", titre:"Ps 123 / 124: Comme un oiseau, nous avons échappé au filet du chasseur", ref:"", url:"https://youtu.be/xPTmDvG7vzg", audio:"", video:"", img:"psaume-123-124.png", paroles:"" },
 
   /* ----- Louange ----- */
   { cat:"louange", titre:"Chante alléluia au Seigneur", url:"https://youtu.be/yG0nRneCnKE", audio:"", video:"", img:"chante-alleluia.png", paroles:"" },
