@@ -20,7 +20,7 @@
 const CHAINE_YOUTUBE = "https://www.youtube.com/@pierre_jr1102";
 
 const CATEGORIES = [
-  { id:"noel",      nom:"La Nativité",           intro:"Pour célébrer la naissance du Sauveur, Emmanuel, Dieu avec nous." },
+  { id:"noel",      nom:"Noël",                  intro:"Pour célébrer la naissance du Sauveur, Emmanuel, Dieu avec nous." },
   { id:"psaumes",   nom:"Psaumes et cantiques",  intro:"Les psaumes et cantiques de la liturgie, à chanter avec l'Église." },
   { id:"louange",   nom:"Louange",               intro:"Pour acclamer le Seigneur et rendre grâce dans la joie." },
   { id:"adoration", nom:"Adoration",             intro:"Pour la prière silencieuse, l'Eucharistie et le cœur à cœur avec Dieu." },
@@ -35,7 +35,7 @@ const CATEGORIES = [
    pour en retirer un, effacez sa ligne.
    ---------------------------------------------------------------- */
 const NOUVEAUTES = [
-  "Psaume 104 /105: Le Seigneur, c’est lui notre Dieu ; il s’est toujours souvenu.",
+  "Ps 123 / 124: Comme un oiseau, nous avons échappé au filet du chasseur",
   "Sanz Nou Regar Segner",
   "Alléluia, c'est Noël !",
   "Psaume-2: Pourquoi ce tumulte parmi les hommes",
@@ -46,7 +46,7 @@ const NOUVEAUTES = [
 ];
 
 const CHANTS = [
-  /* ----- La Nativité ----- */
+  /* ----- Noël ----- */
   { cat:"noel", titre:"Sanz Nou Regar Segner", ref:"", url:"https://youtu.be/ttYTzXnZeTQ", audio:"", video:"", img:"sanz-nou-regar.png", paroles:"" },
   { cat:"noel", titre:"Alléluia, c'est Noël !", ref:"Luc 2, 1-14", url:"https://youtu.be/hur8obO2Ua0", audio:"", video:"", img:"alleluia-cest-noel.png", paroles:"" },
 
@@ -61,7 +61,7 @@ const CHANTS = [
   { cat:"psaumes", titre:"Mon berger, c'est le Seigneur, rien ne manque à mon coeur", ref:"Psaume 22 (23)", url:"https://youtu.be/qnJrxOj4M3g", audio:"", video:"", img:"mon-berger.png", paroles:"" },
   { cat:"psaumes", titre:"Psaume 1", ref:"", url:"https://youtu.be/E0ga8Ak8RBA", audio:"", video:"", img:"psaume-1.png", paroles:"" },
   { cat:"psaumes", titre:"Psaume-2: Pourquoi ce tumulte parmi les hommes", ref:"", url:"https://youtu.be/SND-1JBhQA0", audio:"", video:"", img:"psaume-2.png", paroles:"" },
-  { cat:"psaumes", titre:"Psaume 104 /105: Le Seigneur, c’est lui notre Dieu ; il s’est toujours souvenu.", ref:"Psaume 104 (105)", url:"https://youtu.be/71vcjAPChsA", audio:"", video:"", img:"Abraham_and_Isaac_on_the Hillside.png", paroles:"" },
+  { cat:"psaumes", titre:"Ps 123 / 124: Comme un oiseau, nous avons échappé au filet du chasseur", ref:"", url:"https://youtu.be/xPTmDvG7vzg", audio:"", video:"", img:"Psaume_123_124.png", paroles:"" },
 
   /* ----- Louange ----- */
   { cat:"louange", titre:"Chante alléluia au Seigneur", url:"https://youtu.be/yG0nRneCnKE", audio:"", video:"", img:"chante-alleluia.png", paroles:"" },
