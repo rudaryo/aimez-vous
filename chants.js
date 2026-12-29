@@ -35,6 +35,7 @@ const CATEGORIES = [
    pour en retirer un, effacez sa ligne.
    ---------------------------------------------------------------- */
 const NOUVEAUTES = [
+  "Jésus, lumière dans notre nuit",
   "Ps 123 / 124: Comme un oiseau, nous avons échappé au filet du chasseur",
   "Sanz Nou Regar Segner",
   "Alléluia, c'est Noël !",
@@ -95,6 +96,7 @@ const CHANTS = [
   { cat:"chemin", titre:"Encore vivant", url:"https://youtu.be/nikWhYRY5cI", audio:"", video:"", img:"encore-vivant.png", paroles:"" },
   { cat:"chemin", titre:"La nuit est grande", url:"https://youtu.be/ypbhev4HNf8", audio:"", video:"", img:"nuit-est-grande.png", paroles:"" },
   { cat:"chemin", titre:"Où vont nos cœurs ?", url:"https://youtu.be/X4P38RHmRa8", audio:"", video:"", img:"ou-vont-nos-coeurs.png", paroles:"" },
+  { cat:"chemin", titre:"Jésus, lumière dans notre nuit", ref:"Jean 8, 12 · 1 Jean 1, 5-7", url:"https://youtu.be/biwCj1GNyTg", audio:"", video:"", img:"marcher-vers-la-lumiere.png", paroles:"" },
 
   /* ----- Chants en anglais ----- */
   { cat:"anglais", titre:"Through the Bread and Wine", url:"https://youtu.be/4Xhv_io77cs", audio:"", video:"", img:"bread-and-wine.png", paroles:"" },
